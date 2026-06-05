@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic-settings
+email-validator
+scikit-learn
+numpy
+httpx
+python-jose[cryptography]
+passlib
+pandas
+openpyxl
+joblib
+reportlab
+
